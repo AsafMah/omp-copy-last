@@ -1,0 +1,30 @@
+{
+  "name": "omp-copy-last",
+  "version": "0.1.0",
+  "description": "Oh My Pi extension for copying or opening recent assistant Markdown replies.",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AsafMah/omp-copy-last.git"
+  },
+  "homepage": "https://github.com/AsafMah/omp-copy-last#readme",
+  "bugs": {
+    "url": "https://github.com/AsafMah/omp-copy-last/issues"
+  },
+  "keywords": [
+    "oh-my-pi",
+    "omp",
+    "extension",
+    "markdown",
+    "clipboard"
+  ],
+  "omp": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
